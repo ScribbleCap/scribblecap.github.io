@@ -22,6 +22,13 @@ python3 -m http.server 8000
 Licensed under MIT or Apache-2.0, at your option. The font in `assets/`, Atkinson
 Hyperlegible Next, has its own licence: `assets/atkinson-hyperlegible-next-OFL.txt`.
 
+## Changing a style, script or the preview picture
+
+GitHub Pages lets browsers keep files for 10 minutes, so a new page can load with an old
+stylesheet. When you change `style.css`, `tools.js`, `try/try.css`, `try/try.js` or
+`assets/social.png`, raise its `?v=` number on every page that uses it, `404.html` included.
+When you add a page, add it to `sitemap.xml`.
+
 ## The browser demo
 
 `try/` is a small stand-in for the editor, written for this site: arrow, circle, text and
