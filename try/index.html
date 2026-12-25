@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Try ScribbleCap in your browser</title>
+  <meta name="description" content="Draw arrows, circles and text on a sample screenshot, or one of your own. Nothing to install.">
+  <meta name="theme-color" content="#141414">
+  <link rel="canonical" href="https://scribblecap.github.io/try/">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="try.css">
+</head>
+<body class="demo">
+  <header class="demo-bar">
+    <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="32" height="32">ScribbleCap</a>
+    <h1>Browser demo</h1>
+    <p id="note" role="status">Drag on the picture to draw an arrow. Nothing here is saved.</p>
+    <a class="more" href="/#tools">See all 12 tools</a>
+    <button type="button" class="own" id="own">Open your own picture</button>
+    <input type="file" id="file" accept="image/*" hidden>
+  </header>
+  <main>
+    <div class="demo-tools" role="toolbar" aria-label="Drawing tools">
+      <button type="button" data-tool="arrow" aria-pressed="true"><kbd>A</kbd>Arrow</button>
+      <button type="button" data-tool="circle" aria-pressed="false"><kbd>O</kbd>Circle</button>
+      <button type="button" data-tool="text" aria-pressed="false"><kbd>T</kbd>Text</button>
+      <button type="button" id="undo" disabled>Undo</button>
+    </div>
+    <div class="demo-stage">
+      <div class="demo-sheet" id="sheet">
+        <img id="picture" src="sample.webp" width="1400" height="840" alt="A made-up shop’s order page. The discount is listed, but the total ignores it." draggable="false" fetchpriority="high">
+        <svg id="marks" viewBox="0 0 1400 840" aria-hidden="true"></svg>
+      </div>
+    </div>
+  </main>
+  <noscript><p class="demo-note">The demo needs JavaScript. Turn it on and reload this page.</p></noscript>
+  <script src="try.js" defer></script>
+</body>
+</html>
