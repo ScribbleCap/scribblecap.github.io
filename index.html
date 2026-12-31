@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ScribbleCap: draw on any picture to show what you mean</title>
+  <meta name="description" content="Draw on any picture or screenshot, so nobody has to guess what you mean. Free, no account. Try it in your browser.">
+  <link rel="canonical" href="https://scribblecap.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Stop explaining. Just point.">
+  <meta property="og:description" content="Draw on any picture or screenshot, so nobody has to guess what you mean. Free, no account. Try it in your browser.">
+  <meta property="og:url" content="https://scribblecap.github.io/">
+  <meta property="og:image" content="https://scribblecap.github.io/assets/social.png?v=4">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ScribbleCap. Stop explaining. Just point. A town map with two cafés, one of them circled in red.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#141414">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="40" height="40">ScribbleCap</a>
+    <nav aria-label="Main">
+      <a href="#tour">Features</a>
+      <a href="/developers/">Developers</a>
+      <a href="https://github.com/ScribbleCap/scribblecap">GitHub</a>
+      <a class="button small" href="/try/">Try it</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <h1>Stop explaining. Just point.</h1>
+      <div class="pitch">
+        <p class="lead">ScribbleCap lets you draw on any picture or screenshot, so nobody has to guess what you mean.</p>
+        <div>
+          <div class="actions">
+            <a class="button" href="/try/">Try it on your own picture</a>
+            <a class="quiet" href="#get">Get the app</a>
+          </div>
+          <p class="fine">Free. No account, nothing to install to try it.</p>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="chat">
+          <p class="who"><span aria-hidden="true">S</span>Sam</p>
+          <div class="talk" aria-live="polite">
+            <p class="me">Meet at the café at 2?</p>
+            <p>Which one? There are two</p>
+            <p class="me">The one near the park, sort of on the corner</p>
+            <p>They’re both near the park 😅</p>
+            <div class="me picture" id="picture" role="img" aria-label="Your picture of the map, with a red circle on it."><svg id="sent" viewBox="310 253 440 273" aria-hidden="true"><use href="#town"/><path id="sent-ink" class="ink" d="M487 354C520 335 585 344 602 376C613 408 575 434 530 435C485 435 452 414 457 386C462 360 500 343 541 345"/></svg></div>
+            <p id="reply">Oh, that one! See you at 2.</p>
+          </div>
+        </div>
+        <div class="mapbox">
+          <svg id="map" viewBox="0 50 900 570" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A town map with two cafés, one beside Elm Park and one near the river."><g id="town"><rect width="900" height="700" fill="#f1efe9"/><path d="M0 560C220 500 330 640 560 590C700 560 780 620 900 580V700H0Z" fill="#b9dbe8"/><rect x="330" y="210" width="230" height="190" rx="18" fill="#c9e4bd"/><rect x="690" y="70" width="150" height="110" rx="14" fill="#c9e4bd"/><path d="M0 180L900 150M0 440L900 430M270 0L290 560M610 0L620 590M120 0L130 540M0 310L290 300M620 300L900 290M770 150L780 580M440 0L442 170" fill="none" stroke="#d9d5cb" stroke-width="25" stroke-linecap="round"/><path d="M0 180L900 150M0 440L900 430M270 0L290 560M610 0L620 590M120 0L130 540M0 310L290 300M620 300L900 290M770 150L780 580M440 0L442 170" fill="none" stroke="#fff" stroke-width="21" stroke-linecap="round"/><g fill="#e4e0d6"><rect x="30" y="30" width="70" height="110" rx="6"/><rect x="155" y="30" width="90" height="110" rx="6"/><rect x="155" y="210" width="110" height="70" rx="6"/><rect x="30" y="210" width="75" height="70" rx="6"/><rect x="30" y="340" width="75" height="75" rx="6"/><rect x="155" y="340" width="110" height="75" rx="6"/><rect x="320" y="30" width="95" height="110" rx="6"/><rect x="465" y="30" width="120" height="105" rx="6"/><rect x="320" y="470" width="130" height="70" rx="6"/><rect x="480" y="470" width="110" height="75" rx="6"/><rect x="650" y="330" width="95" height="75" rx="6"/><rect x="805" y="330" width="75" height="75" rx="6"/><rect x="650" y="205" width="95" height="65" rx="6"/><rect x="805" y="205" width="75" height="60" rx="6"/><rect x="650" y="465" width="100" height="80" rx="6"/><rect x="810" y="465" width="70" height="80" rx="6"/><rect x="30" y="470" width="75" height="55" rx="6"/><rect x="160" y="470" width="95" height="60" rx="6"/></g><g class="road"><text x="455" y="442">High Street</text><text x="455" y="172">Station Road</text></g><text class="area" x="445" y="315" fill="#3f7a3a">Elm Park</text><text class="area" x="250" y="612" fill="#3d6f86">River Arden</text><circle cx="355" cy="250" r="11" fill="#3f7a3a"/><circle cx="355" cy="250" r="4" fill="#fff"/><text class="pin" x="373" y="256">Playground</text><circle cx="505" cy="395" r="11" fill="#b45309"/><circle cx="505" cy="395" r="4" fill="#fff"/><text class="pin" x="523" y="401">Café</text><circle cx="495" cy="115" r="11" fill="#475569"/><circle cx="495" cy="115" r="4" fill="#fff"/><text class="pin" x="513" y="121">Station</text><circle cx="660" cy="480" r="11" fill="#b45309"/><circle cx="660" cy="480" r="4" fill="#fff"/><text class="pin" x="678" y="486">Café</text></g><path id="ink" class="ink" d="M487 354C520 335 585 344 602 376C613 408 575 434 530 435C485 435 452 414 457 386C462 360 500 343 541 345"/></svg>
+          <div id="pad"></div>
+          <div class="nudge"><span id="hint">One circle, and Sam knows which café.</span><button type="button" id="again" hidden>Draw it for me</button></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="moments" id="features">
+      <h2 class="wrap">For when words aren’t enough</h2>
+      <section class="wide wrap" aria-labelledby="howto-title">
+        <div>
+          <h3 id="howto-title">Help Dad with his email, without the phone call</h3>
+          <p>Click each thing he needs to press and the numbers count up for you. Send one picture. Done.</p>
+        </div>
+        <img src="assets/how-to.webp" srcset="assets/how-to-1000.webp 1000w, assets/how-to.webp 2000w" sizes="(min-width: 1248px) 1200px, calc(100vw - 48px)" width="2000" height="1334" loading="lazy" alt="A mail app’s away message settings, with a box around the right tab and the numbers 1 to 4 marking what to click in order.">
+      </section>
+
+      <section class="feature wrap" aria-labelledby="broken-title">
+        <div>
+          <h3 id="broken-title">Show what’s broken, so it gets fixed</h3>
+          <p>“The total looks wrong” starts a long conversation. A circle around the total ends it.</p>
+        </div>
+        <img src="assets/window.webp" srcset="assets/window-820.webp 820w, assets/window.webp 1640w" sizes="(min-width: 1248px) 720px, (min-width: 821px) 60vw, calc(100vw - 48px)" width="1640" height="1520" loading="lazy" alt="A shop checkout. The discount message is highlighted and numbered 1. The order total is circled and numbered 2, with a note that reads: Total ignores the discount. Should be $67.20.">
+      </section>
+
+      <section class="feature flip wrap" aria-labelledby="edit-title">
+        <div>
+          <h3 id="edit-title">Move the chair before you lift it</h3>
+          <p>Changed your mind? Open the picture again and your arrows and notes still move. Everyone else just sees an ordinary picture.</p>
+        </div>
+        <img src="assets/edit-later.webp" width="1500" height="1152" loading="lazy" alt="A floor plan opened again. An arrow showing where a chair should go is selected, with a handle at each end.">
+      </section>
+
+      <section class="feature wrap" aria-labelledby="hide-title">
+        <div>
+          <h3 id="hide-title">Share the order, not your address</h3>
+          <p>Redact blacks out the picture itself, so the saved file no longer holds what was there. Copies you made earlier still do.</p>
+        </div>
+        <img src="assets/hide-private.webp" width="1500" height="1000" loading="lazy" alt="A made-up order page. The customer’s name, email, phone and address are blacked out.">
+      </section>
+    </div>
+
+      <section class="tour wrap" id="tour" aria-labelledby="tour-title">
+        <h2 id="tour-title">What you can do with it</h2>
+        <div class="tour-list">
+          <div>
+            <h3>Take a picture of your screen</h3>
+            <p>Part of it, one window or all of it. Set a timer if you need to open a menu first, or take the same area again.</p>
+          </div>
+          <div>
+            <h3>Use a picture you already have</h3>
+            <p>Open a photo, paste one you copied, or drop a file onto the window.</p>
+          </div>
+          <div>
+            <h3>Point things out</h3>
+            <p>Arrows, lines, boxes and circles. A marker, a highlighter, numbered steps and a few stamps.</p>
+          </div>
+          <div>
+            <h3>Say what you mean</h3>
+            <p>Add plain text, a speech bubble, or a label that belongs to a shape.</p>
+          </div>
+          <div>
+            <h3>Tidy it up</h3>
+            <p>Crop, resize, turn or flip the picture, or add space around it. Undo anything you don’t like.</p>
+          </div>
+          <div>
+            <h3>Send it on</h3>
+            <p>Copy it, drag it straight into another app, or save it as a PNG, JPEG or WebP.</p>
+          </div>
+        </div>
+        <p class="notyet"><strong>Not ready yet:</strong> installers, and saving your marks back into a PDF. For now you can mark up a PDF page and export it as a picture.</p>
+      </section>
+
+      <section class="tools wrap" id="tools" aria-labelledby="tools-title">
+        <div class="tools-head">
+          <h2 id="tools-title">Every tool is one key</h2>
+          <p>Pick one to see its mark.</p>
+        </div>
+      <div class="bench">
+        <div class="sheet">
+          <svg viewBox="0 0 560 360" aria-hidden="true">
+            <g data-mark="arrow"><path d="M 90 290 L 88.5 287.4 C 87.8 286.1 88 285.1 89.3 284.3 L 400.6 106.7 L 395.3 97.4 C 394.6 96.1 395 95.5 396.5 95.5 L 430 96 L 413.4 125.1 C 412.6 126.4 411.9 126.4 411.2 125.1 L 405.9 115.8 L 94.5 293.4 C 93.2 294.2 92.2 293.9 91.5 292.6 Z" fill="#e5194a"/></g>
+            <g data-mark="line" hidden><path d="M 90 270 L 470 120" fill="none" stroke="#e5194a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+            <g data-mark="rectangle" hidden><path d="M 110 90 L 450 90 L 450 270 L 110 270 Z" fill="none" stroke="#e5194a" stroke-width="6"/></g>
+            <g data-mark="rounded" hidden><path d="M 125 90 L 435 90 C 443.3 90 450 96.7 450 105 L 450 255 C 450 263.3 443.3 270 435 270 L 125 270 C 116.7 270 110 263.3 110 255 L 110 105 C 110 96.7 116.7 90 125 90 Z" fill="none" stroke="#e5194a" stroke-width="6"/></g>
+            <g data-mark="ellipse" hidden><path d="M 450 180 C 450 229.7 373.9 270 280 270 C 186.1 270 110 229.7 110 180 C 110 130.3 186.1 90 280 90 C 373.9 90 450 130.3 450 180 Z" fill="none" stroke="#e5194a" stroke-width="6"/></g>
+            <g data-mark="marker" hidden><path d="M 75 220 C 77 223 78.9 226.1 81.2 228.9 C 82.9 231.2 84.8 233.4 86.8 235.3 C 89.1 237.5 91.5 239.5 94.1 241.1 C 96 242.2 98 243.1 100.2 243.7 C 102 244.3 104 244.6 106 244.6 C 108 244.6 109.9 244.3 111.8 243.8 C 114 243.3 116.1 242.4 118 241.4 C 120.4 240.1 122.7 238.6 124.7 236.8 C 127.1 234.8 129.2 232.5 131.2 230.2 C 137.2 223.1 143.8 213.5 149.9 204.9 C 156.1 196.1 162.3 185.4 167.9 178 C 169.8 175.5 171.8 173.2 174 170.9 C 176.1 168.7 178.4 166.5 180.8 164.6 C 182.9 163 185 161.5 187.3 160.3 C 189.2 159.4 191.2 158.7 193.2 158.3 C 195.1 158 197.1 157.8 199 157.9 C 201 158 203 158.4 204.9 159 C 207.3 159.7 209.6 160.8 211.8 162.1 C 214 163.5 216 165.1 217.9 166.9 C 223.5 172.4 230.9 182.2 237 190 C 245.3 200.8 254.6 215.3 261 222.9 C 263.2 225.5 265.5 227.9 267.9 230.2 C 269.9 231.9 271.9 233.6 274.1 235 C 276 236.2 278 237.3 280.1 238.1 C 282 238.9 284.1 239.4 286.1 239.7 C 288 240 290 240 291.9 239.8 C 294.3 239.4 296.6 238.8 298.8 237.8 C 301 236.9 303.1 235.7 305 234.2 C 309.4 231 313.2 226.9 316.9 222.9 C 328 210.7 341.6 190.7 348.1 183.2 C 350.3 180.6 352.5 178.2 354.9 175.9 C 356.8 174 358.7 172.3 360.8 170.7 C 362.9 169.1 365 167.5 367.3 166.3 C 369.2 165.3 371.1 164.5 373.1 163.9 C 375 163.4 377 163 379 162.9 C 381.3 162.9 383.5 163.1 385.8 163.6 C 387.9 164.1 389.9 164.9 391.9 165.9 C 394.1 167 396.1 168.4 398 169.8 C 400.1 171.3 402.1 173.1 404.1 174.9 C 408.5 179.1 412.8 183.6 416.8 188.2 C 423.2 195.5 428.6 203.7 435 210.9 C 439.1 215.5 443.4 220 448 224.1 C 450 225.9 452 227.5 454.2 229 C 456.1 230.2 458 231.3 460.1 232.2 C 462 233 464 233.7 466 234.1 C 468.3 234.5 470.6 234.6 472.9 234.5 C 474.8 234.3 476.8 233.9 478.7 233.3 C 480.8 232.7 482.9 231.9 485 231" fill="none" stroke="#e5194a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+            <g data-mark="highlighter" hidden><text x="280" y="190" text-anchor="middle" font-size="30" fill="#1c1c1c">The part that matters</text><path d="M 96 180 L 464 180" fill="none" stroke="rgba(255, 204, 0, 0.4)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/></g>
+            <g data-mark="text" hidden><g transform="translate(280 180) scale(2.1) translate(-280 -180)"><path d="M 180.3 185.7 L 180.3 168.5 L 182.5 168.5 L 182.5 183.7 L 190 183.7 L 190 185.7 L 180.3 185.7 Z M 203.8 179.2 C 203.8 181.3 203.3 183 202.2 184.1 C 201.1 185.3 199.6 185.9 197.8 185.9 C 196.7 185.9 195.7 185.6 194.8 185.1 C 193.9 184.6 193.2 183.8 192.7 182.8 C 192.2 181.8 191.9 180.6 191.9 179.2 C 191.9 177.1 192.4 175.4 193.5 174.3 C 194.6 173.1 196 172.6 197.9 172.6 C 199 172.6 200.1 172.8 201 173.3 C 201.8 173.9 202.5 174.6 203 175.6 C 203.5 176.6 203.8 177.8 203.8 179.2 Z M 194.1 179.2 C 194.1 180.7 194.4 181.9 195 182.8 C 195.6 183.7 196.5 184.1 197.8 184.1 C 199.1 184.1 200.1 183.7 200.7 182.8 C 201.3 181.9 201.6 180.7 201.6 179.2 C 201.6 177.7 201.3 176.5 200.7 175.6 C 200.1 174.8 199.1 174.3 197.8 174.3 C 196.5 174.3 195.6 174.8 195 175.6 C 194.4 176.5 194.1 177.7 194.1 179.2 Z M 218.3 179.2 C 218.3 181.3 217.8 183 216.7 184.1 C 215.6 185.3 214.2 185.9 212.3 185.9 C 211.2 185.9 210.2 185.6 209.3 185.1 C 208.4 184.6 207.7 183.8 207.2 182.8 C 206.7 181.8 206.4 180.6 206.4 179.2 C 206.4 177.1 207 175.4 208 174.3 C 209.1 173.1 210.6 172.6 212.4 172.6 C 213.6 172.6 214.6 172.8 215.5 173.3 C 216.4 173.9 217.1 174.6 217.6 175.6 C 218.1 176.6 218.3 177.8 218.3 179.2 Z M 208.6 179.2 C 208.6 180.7 208.9 181.9 209.5 182.8 C 210.1 183.7 211.1 184.1 212.4 184.1 C 213.7 184.1 214.6 183.7 215.2 182.8 C 215.8 181.9 216.1 180.7 216.1 179.2 C 216.1 177.7 215.8 176.5 215.2 175.6 C 214.6 174.8 213.7 174.3 212.3 174.3 C 211 174.3 210.1 174.8 209.5 175.6 C 208.9 176.5 208.6 177.7 208.6 179.2 Z M 223.7 176.9 C 223.7 177.2 223.7 177.5 223.7 178 C 223.7 178.4 223.7 178.7 223.6 179 L 223.7 179 C 223.8 178.9 224 178.7 224.2 178.5 C 224.4 178.2 224.6 178 224.8 177.7 C 225 177.5 225.1 177.3 225.3 177.1 L 229.4 172.8 L 231.9 172.8 L 226.6 178.3 L 232.2 185.7 L 229.7 185.7 L 225.2 179.7 L 223.7 180.9 L 223.7 185.7 L 221.7 185.7 L 221.7 167.4 L 223.7 167.4 L 223.7 176.9 Z M 242.8 172.8 C 242.8 173.4 242.8 174 242.7 174.6 L 242.8 174.6 C 243.3 173.9 243.8 173.4 244.5 173.1 C 245.3 172.7 246 172.6 246.9 172.6 C 248.4 172.6 249.6 172.9 250.4 173.7 C 251.2 174.4 251.6 175.6 251.6 177.3 L 251.6 185.7 L 249.5 185.7 L 249.5 177.4 C 249.5 175.4 248.5 174.3 246.6 174.3 C 245.2 174.3 244.2 174.7 243.6 175.5 C 243.1 176.3 242.8 177.5 242.8 179 L 242.8 185.7 L 240.7 185.7 L 240.7 167.4 L 242.8 167.4 L 242.8 172.8 Z M 260.5 172.6 C 261.6 172.6 262.6 172.8 263.4 173.3 C 264.1 173.8 264.8 174.4 265.2 175.3 C 265.6 176.2 265.8 177.2 265.8 178.4 L 265.8 179.6 L 257 179.6 C 257 181.1 257.4 182.2 258.1 183 C 258.8 183.7 259.8 184.1 261.1 184.1 C 261.9 184.1 262.7 184 263.3 183.9 C 263.9 183.7 264.6 183.5 265.2 183.2 L 265.2 185.1 C 264.6 185.3 263.9 185.6 263.3 185.7 C 262.7 185.8 261.9 185.9 261 185.9 C 259.8 185.9 258.7 185.6 257.8 185.2 C 256.9 184.7 256.1 183.9 255.6 182.9 C 255.1 181.9 254.8 180.7 254.8 179.3 C 254.8 177.9 255.1 176.7 255.5 175.7 C 256 174.7 256.7 173.9 257.5 173.4 C 258.4 172.8 259.4 172.6 260.5 172.6 Z M 260.5 174.3 C 259.5 174.3 258.7 174.6 258.1 175.3 C 257.5 175.9 257.2 176.8 257.1 178 L 263.6 178 C 263.6 176.9 263.3 176 262.8 175.3 C 262.3 174.6 261.6 174.3 260.5 174.3 Z M 275.1 172.6 C 275.3 172.6 275.6 172.6 275.9 172.6 C 276.1 172.6 276.4 172.6 276.6 172.7 L 276.3 174.6 C 276.1 174.6 275.9 174.6 275.6 174.5 C 275.4 174.5 275.2 174.5 274.9 174.5 C 274.3 174.5 273.7 174.7 273.1 175 C 272.5 175.4 272.1 175.9 271.7 176.5 C 271.4 177.2 271.2 177.9 271.2 178.8 L 271.2 185.7 L 269.1 185.7 L 269.1 172.8 L 270.8 172.8 L 271 175.1 L 271.1 175.1 C 271.6 174.4 272.1 173.8 272.8 173.3 C 273.4 172.8 274.2 172.6 275.1 172.6 Z M 283.5 172.6 C 284.6 172.6 285.5 172.8 286.3 173.3 C 287.1 173.8 287.7 174.4 288.1 175.3 C 288.6 176.2 288.8 177.2 288.8 178.4 L 288.8 179.6 L 280 179.6 C 280 181.1 280.4 182.2 281.1 183 C 281.8 183.7 282.8 184.1 284.1 184.1 C 284.9 184.1 285.6 184 286.3 183.9 C 286.9 183.7 287.5 183.5 288.2 183.2 L 288.2 185.1 C 287.6 185.3 286.9 185.6 286.3 185.7 C 285.6 185.8 284.9 185.9 284 185.9 C 282.8 185.9 281.7 185.6 280.8 185.2 C 279.8 184.7 279.1 183.9 278.6 182.9 C 278.1 181.9 277.8 180.7 277.8 179.3 C 277.8 177.9 278 176.7 278.5 175.7 C 279 174.7 279.6 173.9 280.5 173.4 C 281.3 172.8 282.3 172.6 283.5 172.6 Z M 283.5 174.3 C 282.4 174.3 281.7 174.6 281.1 175.3 C 280.5 175.9 280.1 176.8 280 178 L 286.6 178 C 286.6 176.9 286.3 176 285.8 175.3 C 285.3 174.6 284.5 174.3 283.5 174.3 Z M 304.2 174.4 L 301 174.4 L 301 185.7 L 298.9 185.7 L 298.9 174.4 L 296.6 174.4 L 296.6 173.4 L 298.9 172.7 L 298.9 172 C 298.9 170.3 299.2 169.1 300 168.4 C 300.7 167.7 301.7 167.3 303 167.3 C 303.6 167.3 304 167.3 304.4 167.4 C 304.9 167.5 305.2 167.6 305.5 167.7 L 305 169.4 C 304.7 169.3 304.4 169.2 304.1 169.1 C 303.8 169.1 303.4 169 303.1 169 C 302.4 169 301.8 169.3 301.5 169.7 C 301.1 170.2 301 170.9 301 172 L 301 172.8 L 304.2 172.8 L 304.2 174.4 Z M 307.6 168 C 307.9 168 308.2 168.1 308.5 168.3 C 308.7 168.5 308.8 168.8 308.8 169.3 C 308.8 169.8 308.7 170.1 308.5 170.3 C 308.2 170.5 307.9 170.7 307.6 170.7 C 307.3 170.7 307 170.5 306.7 170.3 C 306.5 170.1 306.4 169.8 306.4 169.3 C 306.4 168.8 306.5 168.5 306.7 168.3 C 307 168.1 307.3 168 307.6 168 Z M 308.7 172.8 L 308.7 185.7 L 306.5 185.7 L 306.5 172.8 L 308.7 172.8 Z M 318.7 172.6 C 319 172.6 319.2 172.6 319.5 172.6 C 319.8 172.6 320 172.6 320.2 172.7 L 320 174.6 C 319.8 174.6 319.5 174.6 319.3 174.5 C 319.1 174.5 318.8 174.5 318.6 174.5 C 317.9 174.5 317.3 174.7 316.7 175 C 316.2 175.4 315.7 175.9 315.4 176.5 C 315 177.2 314.8 177.9 314.8 178.8 L 314.8 185.7 L 312.7 185.7 L 312.7 172.8 L 314.5 172.8 L 314.7 175.1 L 314.8 175.1 C 315.2 174.4 315.8 173.8 316.4 173.3 C 317.1 172.8 317.8 172.6 318.7 172.6 Z M 331 182.1 C 331 183.4 330.6 184.3 329.6 184.9 C 328.7 185.6 327.5 185.9 325.9 185.9 C 325 185.9 324.2 185.8 323.6 185.7 C 322.9 185.5 322.4 185.3 321.9 185.1 L 321.9 183.2 C 322.4 183.4 323 183.7 323.7 183.9 C 324.4 184.1 325.2 184.2 325.9 184.2 C 327 184.2 327.8 184 328.3 183.7 C 328.7 183.3 329 182.9 329 182.3 C 329 182 328.9 181.7 328.7 181.4 C 328.5 181.2 328.2 180.9 327.8 180.7 C 327.3 180.4 326.7 180.1 325.8 179.8 C 325 179.5 324.3 179.2 323.7 178.8 C 323.1 178.5 322.6 178.1 322.3 177.7 C 322 177.2 321.8 176.7 321.8 176 C 321.8 174.9 322.3 174 323.2 173.4 C 324.1 172.8 325.2 172.6 326.7 172.6 C 327.4 172.6 328.2 172.6 328.9 172.8 C 329.5 172.9 330.2 173.1 330.8 173.4 L 330 175.1 C 329.5 174.9 328.9 174.7 328.3 174.5 C 327.7 174.4 327.1 174.3 326.5 174.3 C 325.6 174.3 325 174.4 324.5 174.7 C 324.1 175 323.8 175.4 323.8 175.8 C 323.8 176.2 324 176.5 324.2 176.7 C 324.4 177 324.7 177.2 325.2 177.5 C 325.7 177.7 326.3 178 327.2 178.3 C 328 178.6 328.7 178.9 329.2 179.2 C 329.8 179.5 330.3 179.9 330.6 180.4 C 330.9 180.8 331 181.4 331 182.1 Z M 338.4 184.2 C 338.8 184.2 339.1 184.1 339.4 184.1 C 339.8 184 340 184 340.2 183.9 L 340.2 185.5 C 340 185.6 339.7 185.7 339.3 185.8 C 338.9 185.9 338.5 185.9 338.1 185.9 C 337.4 185.9 336.8 185.8 336.2 185.5 C 335.7 185.3 335.2 184.9 334.8 184.3 C 334.5 183.8 334.3 183 334.3 181.9 L 334.3 174.4 L 332.5 174.4 L 332.5 173.4 L 334.3 172.6 L 335.2 169.8 L 336.4 169.8 L 336.4 172.8 L 340.1 172.8 L 340.1 174.4 L 336.4 174.4 L 336.4 181.9 C 336.4 182.6 336.6 183.2 337 183.6 C 337.4 184 337.8 184.2 338.4 184.2 Z" fill="#e5194a"/></g></g>
+            <g data-mark="step" hidden><g transform="translate(280 180) scale(1.45) translate(-280 -180)"><path d="M 184 180 C 184 193.3 173.3 204 160 204 C 146.7 204 136 193.3 136 180 C 136 166.7 146.7 156 160 156 C 173.3 156 184 166.7 184 180 Z" fill="#e5194a"/><path d="M 162.5 193.2 L 159.3 193.2 L 159.3 174.8 C 159.3 173.7 159.3 172.8 159.3 172.2 C 159.3 171.6 159.4 170.9 159.4 170.2 C 159 170.6 158.7 170.9 158.4 171.2 C 158 171.5 157.6 171.8 157.1 172.2 L 154.3 174.5 L 152.6 172.3 L 159.8 166.8 L 162.5 166.8 L 162.5 193.2 Z" fill="#ffffff"/><path d="M 304 180 C 304 193.3 293.3 204 280 204 C 266.7 204 256 193.3 256 180 C 256 166.7 266.7 156 280 156 C 293.3 156 304 166.7 304 180 Z" fill="#e5194a"/><path d="M 288.1 193.2 L 270.9 193.2 L 270.9 190.5 L 277.7 183.6 C 279 182.3 280.1 181.2 281 180.1 C 281.9 179.1 282.6 178.1 283.1 177.1 C 283.6 176.2 283.8 175.1 283.8 173.9 C 283.8 172.5 283.4 171.4 282.5 170.6 C 281.7 169.9 280.6 169.5 279.2 169.5 C 277.9 169.5 276.8 169.8 275.9 170.2 C 274.9 170.6 273.9 171.2 272.9 172 L 271.2 169.9 C 272.2 169 273.4 168.3 274.7 167.7 C 276 167.1 277.5 166.8 279.2 166.8 C 281.6 166.8 283.5 167.4 284.9 168.6 C 286.4 169.9 287.1 171.6 287.1 173.7 C 287.1 175.1 286.8 176.4 286.2 177.6 C 285.7 178.7 284.9 179.9 283.9 181.1 C 282.9 182.2 281.7 183.5 280.4 184.8 L 275 190.1 L 275 190.3 L 288.1 190.3 L 288.1 193.2 Z" fill="#ffffff"/><path d="M 424 180 C 424 193.3 413.3 204 400 204 C 386.7 204 376 193.3 376 180 C 376 166.7 386.7 156 400 156 C 413.3 156 424 166.7 424 180 Z" fill="#e5194a"/><path d="M 406.1 173.2 C 406.1 174.9 405.6 176.3 404.7 177.3 C 403.7 178.3 402.4 179 400.8 179.3 L 400.8 179.5 C 402.8 179.7 404.4 180.3 405.4 181.4 C 406.4 182.5 406.9 183.8 406.9 185.5 C 406.9 187 406.5 188.3 405.8 189.5 C 405.1 190.7 404.1 191.6 402.6 192.2 C 401.2 192.9 399.3 193.2 397 193.2 C 395.7 193.2 394.4 193.1 393.3 192.9 C 392.1 192.7 391 192.3 390 191.8 L 390 188.8 C 391.1 189.4 392.2 189.8 393.5 190.1 C 394.7 190.4 395.9 190.5 397.1 190.5 C 399.4 190.5 401 190.1 402 189.2 C 403.1 188.3 403.6 187.1 403.6 185.5 C 403.6 183.9 402.9 182.7 401.7 182 C 400.4 181.3 398.7 180.9 396.4 180.9 L 393.9 180.9 L 393.9 178.2 L 396.4 178.2 C 398.5 178.2 400.1 177.8 401.2 176.9 C 402.3 176 402.9 174.8 402.9 173.4 C 402.9 172.1 402.4 171.2 401.6 170.5 C 400.8 169.8 399.6 169.5 398.2 169.5 C 396.8 169.5 395.6 169.7 394.6 170.1 C 393.6 170.5 392.7 171 391.7 171.6 L 390.1 169.5 C 391 168.7 392.2 168.1 393.5 167.6 C 394.9 167.1 396.4 166.8 398.1 166.8 C 400.8 166.8 402.8 167.4 404.1 168.6 C 405.4 169.8 406.1 171.3 406.1 173.2 Z" fill="#ffffff"/></g></g>
+            <g data-mark="stamp" hidden><g transform="translate(280 180) scale(3) translate(-280 -180)"><path d="M 304 180 C 304 193.3 293.3 204 280 204 C 266.7 204 256 193.3 256 180 C 256 166.7 266.7 156 280 156 C 293.3 156 304 166.7 304 180 Z" fill="#147062"/><path d="M 265.1 176.4 L 265.1 169.9" fill="none" stroke="#ffffff" stroke-width="1.6799999475479126" stroke-linecap="round" stroke-linejoin="round"/><path d="M 265.1 169.9 L 271.6 165.1" fill="none" stroke="#ffffff" stroke-width="1.6799999475479126" stroke-linecap="round" stroke-linejoin="round"/><path d="M 288.4 194.9 L 294.9 190.1" fill="none" stroke="#ffffff" stroke-width="1.6799999475479126" stroke-linecap="round" stroke-linejoin="round"/><path d="M 294.9 190.1 L 294.9 183.6" fill="none" stroke="#ffffff" stroke-width="1.6799999475479126" stroke-linecap="round" stroke-linejoin="round"/><path d="M 271.4 180.5 L 278.8 187.7 L 290.1 174.2" fill="none" stroke="#ffffff" stroke-width="3.359999895095825" stroke-linecap="round" stroke-linejoin="round"/><path d="M 292 169.7 C 292 170.6 291.2 171.4 290.3 171.4 C 289.4 171.4 288.6 170.6 288.6 169.7 C 288.6 168.8 289.4 168 290.3 168 C 291.2 168 292 168.8 292 169.7 Z" fill="#ffffff"/></g></g>
+            <g data-mark="pixelate" hidden><rect x="112" y="144" width="24" height="24" fill="#a5a5a5"/><rect x="136" y="144" width="24" height="24" fill="#777777"/><rect x="160" y="144" width="24" height="24" fill="#dadada"/><rect x="184" y="144" width="24" height="24" fill="#c4c4c4"/><rect x="208" y="144" width="24" height="24" fill="#c4c4c4"/><rect x="232" y="144" width="24" height="24" fill="#a5a5a5"/><rect x="256" y="144" width="24" height="24" fill="#dadada"/><rect x="280" y="144" width="24" height="24" fill="#dadada"/><rect x="304" y="144" width="24" height="24" fill="#dadada"/><rect x="328" y="144" width="24" height="24" fill="#c4c4c4"/><rect x="352" y="144" width="24" height="24" fill="#f2f2f2"/><rect x="376" y="144" width="24" height="24" fill="#777777"/><rect x="400" y="144" width="24" height="24" fill="#dadada"/><rect x="424" y="144" width="24" height="24" fill="#a5a5a5"/><rect x="112" y="168" width="24" height="24" fill="#f2f2f2"/><rect x="136" y="168" width="24" height="24" fill="#f2f2f2"/><rect x="160" y="168" width="24" height="24" fill="#777777"/><rect x="184" y="168" width="24" height="24" fill="#777777"/><rect x="208" y="168" width="24" height="24" fill="#a5a5a5"/><rect x="232" y="168" width="24" height="24" fill="#dadada"/><rect x="256" y="168" width="24" height="24" fill="#777777"/><rect x="280" y="168" width="24" height="24" fill="#a5a5a5"/><rect x="304" y="168" width="24" height="24" fill="#dadada"/><rect x="328" y="168" width="24" height="24" fill="#777777"/><rect x="352" y="168" width="24" height="24" fill="#777777"/><rect x="376" y="168" width="24" height="24" fill="#a5a5a5"/><rect x="400" y="168" width="24" height="24" fill="#a5a5a5"/><rect x="424" y="168" width="24" height="24" fill="#777777"/><rect x="112" y="192" width="24" height="24" fill="#777777"/><rect x="136" y="192" width="24" height="24" fill="#777777"/><rect x="160" y="192" width="24" height="24" fill="#dadada"/><rect x="184" y="192" width="24" height="24" fill="#f2f2f2"/><rect x="208" y="192" width="24" height="24" fill="#777777"/><rect x="232" y="192" width="24" height="24" fill="#c4c4c4"/><rect x="256" y="192" width="24" height="24" fill="#f2f2f2"/><rect x="280" y="192" width="24" height="24" fill="#a5a5a5"/><rect x="304" y="192" width="24" height="24" fill="#a5a5a5"/><rect x="328" y="192" width="24" height="24" fill="#a5a5a5"/><rect x="352" y="192" width="24" height="24" fill="#c4c4c4"/><rect x="376" y="192" width="24" height="24" fill="#777777"/><rect x="400" y="192" width="24" height="24" fill="#dadada"/><rect x="424" y="192" width="24" height="24" fill="#f2f2f2"/></g>
+            <g data-mark="redact" hidden><rect x="112" y="144" width="336" height="72" fill="#000"/></g>
+          </svg>
+          <p aria-live="polite" id="about">A bold arrow with the point where you let go.</p>
+        </div>
+        <ul class="keys">
+          <li><button type="button" data-tool="arrow" data-key="a" data-about="A bold arrow with the point where you let go." aria-pressed="true"><kbd>A</kbd>Arrow</button></li>
+          <li><button type="button" data-tool="line" data-key="l" data-about="A straight line between two points." aria-pressed="false"><kbd>L</kbd>Line</button></li>
+          <li><button type="button" data-tool="rectangle" data-key="r" data-about="A box around the thing you mean." aria-pressed="false"><kbd>R</kbd>Rectangle</button></li>
+          <li><button type="button" data-tool="rounded" data-key="u" data-about="The same box with softer corners." aria-pressed="false"><kbd>U</kbd>Rounded rectangle</button></li>
+          <li><button type="button" data-tool="ellipse" data-key="o" data-about="A ring around a number, a face or a button." aria-pressed="false"><kbd>O</kbd>Ellipse</button></li>
+          <li><button type="button" data-tool="marker" data-key="m" data-about="Freehand drawing, smoothed as you go." aria-pressed="false"><kbd>M</kbd>Marker</button></li>
+          <li><button type="button" data-tool="highlighter" data-key="h" data-about="See-through colour over the words that matter." aria-pressed="false"><kbd>H</kbd>Highlighter</button></li>
+          <li><button type="button" data-tool="text" data-key="t" data-about="Plain text, a speech bubble or a label on a shape." aria-pressed="false"><kbd>T</kbd>Text</button></li>
+          <li><button type="button" data-tool="step" data-key="n" data-about="Numbered steps that renumber when you delete one." aria-pressed="false"><kbd>N</kbd>Step counter</button></li>
+          <li><button type="button" data-tool="stamp" data-key="s" data-about="A ready-made mark: check, alert or spark." aria-pressed="false"><kbd>S</kbd>Stamp</button></li>
+          <li><button type="button" data-tool="pixelate" data-key="p" data-about="Turns detail into blocks. For anything secret, use Redact." aria-pressed="false"><kbd>P</kbd>Pixelate</button></li>
+          <li><button type="button" data-tool="redact" data-key="x" data-about="A solid block. What was under it is gone." aria-pressed="false"><kbd>X</kbd>Redact</button></li>
+        </ul>
+      </div>
+      </section>
+
+    <section class="get" id="get" aria-labelledby="get-title">
+      <div class="wrap">
+        <div>
+          <h2 id="get-title">Free, and no account needed</h2>
+          <p>No price and no sign-up. It’s open source, so anyone can see how it’s made.</p>
+          <p>The installers aren’t ready yet. Until they are, draw in the browser demo, or follow the project to hear about the first release.</p>
+          <div class="actions">
+            <a class="button" href="/try/">Try it in your browser</a>
+            <a class="quiet" href="https://github.com/ScribbleCap/scribblecap">Follow on GitHub</a>
+          </div>
+        </div>
+        <ul>
+          <li><strong>Mac</strong><span>Installer coming</span></li>
+          <li><strong>Windows</strong><span>Installer coming</span></li>
+          <li><strong>Linux</strong><span>Installer coming. Screenshots need X11 for now.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="help wrap" id="help" aria-labelledby="help-title">
+      <h2 id="help-title">You don’t have to write code to help</h2>
+      <div>
+        <p>ScribbleCap is made in the open, and anyone can shape it. Try the demo and tell us what confused you, what broke, or what you wish it did. All you need is a free GitHub account.</p>
+        <div class="actions">
+          <a class="quiet" href="https://github.com/ScribbleCap/scribblecap/issues/new/choose">Report a problem or share an idea</a>
+          <a class="quiet" href="/developers/">Build it yourself</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <ul>
+        <li><a href="/try/">Browser demo</a></li>
+        <li><a href="/developers/">Developers</a></li>
+        <li><a href="https://github.com/ScribbleCap/scribblecap/issues">Report a problem</a></li>
+        <li><a href="https://github.com/ScribbleCap/scribblecap/blob/main/.github/CONTRIBUTING.md">Contribute</a></li>
+      </ul>
+      <div class="legal">
+        <p>ScribbleCap is an independent, open-source project licensed under either the MIT License or the Apache License, Version 2.0, at your option.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="hero.js?v=1"></script>
+  <script src="tools.js?v=3" defer></script>
+</body>
+</html>

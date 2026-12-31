@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build ScribbleCap from source</title>
+  <meta name="description" content="Run ScribbleCap from source. The commands, the tools you need, and the formats and systems it supports.">
+  <link rel="canonical" href="https://scribblecap.github.io/developers/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Build ScribbleCap from source">
+  <meta property="og:description" content="Run ScribbleCap from source. The commands, the tools you need, and the formats and systems it supports.">
+  <meta property="og:url" content="https://scribblecap.github.io/developers/">
+  <meta property="og:image" content="https://scribblecap.github.io/assets/social.png?v=4">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ScribbleCap. Stop explaining. Just point. A town map with two cafés, one of them circled in red.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#141414">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css?v=3">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="40" height="40">ScribbleCap</a>
+    <nav aria-label="Main">
+      <a href="/#tour">Features</a>
+      <a href="/developers/" aria-current="page">Developers</a>
+      <a href="https://github.com/ScribbleCap/scribblecap">GitHub</a>
+      <a class="button small" href="/try/">Try it</a>
+    </nav>
+  </header>
+
+  <main id="main" class="developers wrap">
+      <h1>Build it from source</h1>
+      <div class="run">
+        <div>
+          <p>Built with Rust and Tauri. You’ll need Git, Rust, Node.js 24 and pnpm; the <a href="https://github.com/ScribbleCap/scribblecap#try-it-from-source">setup guide</a> covers each. The first run takes a few minutes.</p>
+        </div>
+        <pre tabindex="0" aria-label="Commands to run ScribbleCap from source"><code>git clone https://github.com/ScribbleCap/scribblecap
+cd scribblecap
+pnpm --dir ui install
+pnpm --dir ui tauri dev</code></pre>
+      </div>
+      <h2>What it supports</h2>
+      <dl>
+        <div><dt>Takes screenshots on</dt><dd>macOS, Windows and Linux with X11. Wayland is in progress.</dd></div>
+        <div><dt>Exports as</dt><dd>PNG, JPEG, WebP, AVIF, TIFF, BMP and GIF.</dd></div>
+        <div><dt>Opens</dt><dd>All of those, plus SVG, PDF, and HEIC where the system can read it.</dd></div>
+        <div><dt>Still to come</dt><dd>Installers and saving into PDFs (<a href="https://github.com/ScribbleCap/scribblecap/blob/main/docs/roadmap.md">roadmap</a>).</dd></div>
+      </dl>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <ul>
+        <li><a href="/try/">Browser demo</a></li>
+        <li><a href="/developers/">Developers</a></li>
+        <li><a href="https://github.com/ScribbleCap/scribblecap/issues">Report a problem</a></li>
+        <li><a href="https://github.com/ScribbleCap/scribblecap/blob/main/.github/CONTRIBUTING.md">Contribute</a></li>
+      </ul>
+      <div class="legal">
+        <p>ScribbleCap is an independent, open-source project licensed under either the MIT License or the Apache License, Version 2.0, at your option.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

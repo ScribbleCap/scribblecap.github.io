@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Try ScribbleCap in your browser</title>
+  <meta name="description" content="Draw arrows, circles and text on a sample screenshot, or one of your own. Nothing to install.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Try ScribbleCap in your browser">
+  <meta property="og:description" content="Draw arrows, circles and text on a sample screenshot, or one of your own. Nothing to install.">
+  <meta property="og:url" content="https://scribblecap.github.io/try/">
+  <meta property="og:image" content="https://scribblecap.github.io/assets/social.png?v=4">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ScribbleCap. Stop explaining. Just point. A town map with two cafés, one of them circled in red.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#141414">
+  <link rel="canonical" href="https://scribblecap.github.io/try/">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css?v=3">
+  <link rel="stylesheet" href="try.css?v=3">
+</head>
+<body class="demo">
+  <header class="demo-bar">
+    <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="32" height="32">ScribbleCap</a>
+    <h1>Browser demo</h1>
+    <p id="note" role="status">Drag on the picture to draw an arrow. Nothing here is saved.</p>
+    <a class="more" href="/#tools">See all 12 tools</a>
+    <button type="button" class="own" id="own">Open your own picture</button>
+    <input type="file" id="file" accept="image/*" hidden>
+  </header>
+  <main>
+    <div class="demo-tools" role="toolbar" aria-label="Drawing tools">
+      <button type="button" data-tool="arrow" aria-pressed="true"><kbd>A</kbd>Arrow</button>
+      <button type="button" data-tool="circle" aria-pressed="false"><kbd>O</kbd>Circle</button>
+      <button type="button" data-tool="text" aria-pressed="false"><kbd>T</kbd>Text</button>
+      <button type="button" id="undo" disabled>Undo</button>
+      <div class="colours" role="group" aria-label="Colour">
+        <button type="button" data-colour="#e5194a" style="--c: #e5194a" aria-label="Red" title="Red" aria-pressed="true"></button>
+        <button type="button" data-colour="#ffcc00" style="--c: #ffcc00" aria-label="Yellow" title="Yellow" aria-pressed="false"></button>
+        <button type="button" data-colour="#34c759" style="--c: #34c759" aria-label="Green" title="Green" aria-pressed="false"></button>
+        <button type="button" data-colour="#007aff" style="--c: #007aff" aria-label="Blue" title="Blue" aria-pressed="false"></button>
+        <button type="button" data-colour="#ffffff" style="--c: #ffffff" aria-label="White" title="White" aria-pressed="false"></button>
+        <button type="button" data-colour="#000000" style="--c: #000000" aria-label="Black" title="Black" aria-pressed="false"></button>
+      </div>
+    </div>
+    <div class="demo-stage">
+      <div class="demo-sheet" id="sheet">
+        <img id="picture" src="sample.webp" width="1400" height="840" alt="A made-up shop’s order page. The discount is listed, but the total ignores it." draggable="false" fetchpriority="high">
+        <svg id="marks" viewBox="0 0 1400 840" aria-hidden="true"></svg>
+      </div>
+    </div>
+  </main>
+  <noscript><p class="demo-note">The demo needs JavaScript. Turn it on and reload this page.</p></noscript>
+  <script src="try.js?v=4" defer></script>
+</body>
+</html>
